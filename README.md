@@ -31,6 +31,7 @@ A curated starting list of platforms where founders can discover, launch, and sh
 |---|---|---|
 | SaaSHub | Discovering software and alternatives | https://www.saashub.com/ |
 | AlternativeTo | Finding and comparing software alternatives | https://alternativeto.net/ |
+| Startup Buffer | Listing a startup by market and country, with an alternatives page | https://startupbuffer.com/ |
 | G2 | Software discovery, reviews, and comparisons | https://www.g2.com/ |
 | SourceForge | Software discovery and project hosting | https://sourceforge.net/ |
 | Startup Stash | Discovering tools and resources for startups | https://startupstash.com/ |
