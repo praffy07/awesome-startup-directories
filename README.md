@@ -29,6 +29,7 @@ A curated starting list of platforms where founders can discover, launch, and sh
 
 | Platform | What it's useful for | Website |
 |---|---|---|
+| BotsTest | Discovering robotics and embodied AI hardware, software, models, and learning resources | https://botstest.com/ |
 | SaaSHub | Discovering software and alternatives | https://www.saashub.com/ |
 | AlternativeTo | Finding and comparing software alternatives | https://alternativeto.net/ |
 | G2 | Software discovery, reviews, and comparisons | https://www.g2.com/ |
