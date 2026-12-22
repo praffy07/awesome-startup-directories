@@ -38,6 +38,7 @@ A curated starting list of platforms where founders can discover, launch, and sh
 | There's An AI For That | Discovering AI tools | https://www.theresanaiforthat.com/ |
 | Futurepedia | Discovering AI tools | https://www.futurepedia.io/ |
 | FutureTools | Discovering AI tools | https://www.futuretools.io/ |
+| Tool Index | Discovering and listing AI tools, SaaS and developer software | https://toolindex.net/ |
 
 ## Founder, company, and community platforms
 
