@@ -24,6 +24,7 @@ A curated starting list of platforms where founders can discover, launch, and sh
 | BetaList | Discovering early-stage startups | https://betalist.com/ |
 | DevHunt | Discovering developer tools | https://devhunt.org/ |
 | Hunted Space | Exploring Product Hunt launch history and product discovery | https://www.hunted.space/ |
+| RankInPublic | Launching SaaS & web products in weekly tournaments (DR 55, keyless Agent API & /llms.txt) | https://rankinpublic.xyz/agents |
 
 ## SaaS and software directories
 
