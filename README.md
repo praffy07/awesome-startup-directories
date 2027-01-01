@@ -30,6 +30,7 @@ A curated starting list of platforms where founders can discover, launch, and sh
 | Platform | What it's useful for | Website |
 |---|---|---|
 | SaaSHub | Discovering software and alternatives | https://www.saashub.com/ |
+| AffiliList | Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs | AffiliList |
 | AlternativeTo | Finding and comparing software alternatives | https://alternativeto.net/ |
 | G2 | Software discovery, reviews, and comparisons | https://www.g2.com/ |
 | SourceForge | Software discovery and project hosting | https://sourceforge.net/ |
